@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gruha Alankara - AI Interior Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Gruha Alankara</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#design">Design Studio</a>
+        <a href="#catalog">Furniture</a>
+        <a href="#assistant">AI Buddy</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Transform Your Space with AI & AR</h2>
+    <p>Personalized Interior Design powered by AI & Voice Assistant</p>
+    <button onclick="scrollToSection('design')">Start Designing</button>
+</section>
+
+<section id="design" class="section">
+    <h2>Design Studio</h2>
+
+    <div class="card">
+        <h3>Select Design Style</h3>
+        <div class="grid">
+            <div class="style-card">Modern</div>
+            <div class="style-card">Minimal</div>
+            <div class="style-card">Traditional</div>
+            <div class="style-card">Luxury</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Live AR Camera</h3>
+        <video id="camera" autoplay></video>
+        <div class="btn-group">
+            <button onclick="startCamera()">Start Camera</button>
+            <button onclick="stopCamera()">Stop Camera</button>
+        </div>
+    </div>
+</section>
+
+<section id="catalog" class="section">
+    <h2>Furniture Catalog</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Sofa</h3>
+            <p>₹25,000</p>
+            <button>Book Now</button>
+        </div>
+        <div class="card">
+            <h3>Dining Table</h3>
+            <p>₹18,000</p>
+            <button>Book Now</button>
+        </div>
+        <div class="card">
+            <h3>Wardrobe</h3>
+            <p>₹30,000</p>
+            <button>Book Now</button>
+        </div>
+    </div>
+</section>
+
+<section id="assistant" class="section">
+    <h2>AI Voice Assistant</h2>
+    <p>Talk to our intelligent Buddy in English, Hindi, or Telugu</p>
+    <button onclick="startVoice()">🎙️ Start Voice Assistant</button>
+    <p id="voiceStatus"></p>
+</section>
+
+<footer>
+    <p>© 2026 Gruha Alankara | AI Powered Interior Platform</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
