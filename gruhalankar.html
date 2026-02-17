@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero">
+    <h1>Redesign Your Space with AI</h1>
+    <p>Upload a photo of your room and let our AI generate stunning interior design ideas instantly.</p>
+    {% if current_user.is_authenticated %}
+    <a href="{{ url_for('create_design') }}" class="btn-primary">Start Designing</a>
+    {% else %}
+    <a href="{{ url_for('register') }}" class="btn-primary">Get Started</a>
+    {% endif %}
+</div>
+
+<div class="features">
+    <div class="feature-card card">
+        <i class="fas fa-magic fa-2x" style="color: var(--secondary);"></i>
+        <h3>AI Generation</h3>
+        <p>Get personalized design recommendations based on your unique style preferences.</p>
+    </div>
+    <div class="feature-card card">
+        <i class="fas fa-vr-cardboard fa-2x" style="color: var(--primary);"></i>
+        <h3>AR Visualization</h3>
+        <p>Preview furniture and designs in your actual space using Augmented Reality.</p>
+    </div>
+    <div class="feature-card card">
+        <i class="fas fa-robot fa-2x" style="color: #10b981;"></i>
+        <h3>Buddy Assistant</h3>
+        <p>Your personal AI assistant to help find furniture and manage bookings.</p>
+    </div>
+</div>
+
+<style>
+    .hero {
+        text-align: center;
+        padding: 5rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        -webkit-background_clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 1rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+        color: var(--text-muted);
+        margin-bottom: 2rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 4rem;
+    }
+
+    .feature-card {
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .feature-card i {
+        margin-bottom: 1rem;
+    }
+</style>
+{% endblock %}
